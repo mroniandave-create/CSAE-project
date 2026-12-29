@@ -1,0 +1,234 @@
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f6fa;
+    color: #293744;
+    font-size: 16px;
+}
+
+/* HEADER */
+header {
+    background-color: #205486;
+    color: white;
+    padding: 25px 20px;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN TWO-COLUMN LAYOUT */
+main {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 2.3fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+/* NOTICE CARDS GRID */
+.notices-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.notice {
+    background-color: white;
+    border: 1px solid #d5dce2;
+    border-radius: 10px;
+    padding: 24px 20px;
+}
+
+.notice h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.notice p {
+    line-height: 1.5;
+    margin: 12px 0 0;
+}
+
+.notice .meta {
+    margin-bottom: 14px;
+    color: #3d4f5f;
+    line-height: 1.8;
+}
+
+.notice span {
+    background-color: #e1edf7;
+    color: #194675;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* DEADLINES SIDEBAR */
+#deadlines h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+#deadlines ul {
+    line-height: 1.7;
+    margin-top: 0;
+    margin-bottom: 25px;
+    padding-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    padding: 10px;
+    font-size: 16px;
+    color: #293744;
+}
+
+th, td {
+    border: 1px solid #d5dce2;
+    padding: 12px 10px;
+    text-align: left;
+    line-height: 1.4;
+}
+
+th {
+    background-color: #dfebf6;
+}
+
+/* POST NOTICE FORM */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d5dce2;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background-color: white;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+button {
+    background-color: #194675;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #123657;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .notices-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .notices-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
